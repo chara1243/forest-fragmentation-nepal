@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Forest Fragmentation Mapping for Nepal (Google Earth Engine)"
+type: software
+version: 1.1.0
+date-released: 2026-12-11
+license: MIT
+authors:
+  - family-names: Bhattarai
+    given-names: Charan
+repository-code: "https://github.com/YOUR-USERNAME/forest-fragmentation-nepal"
+keywords:
+  - forest fragmentation
+  - Google Earth Engine
+  - ESA WorldCover
+  - Nepal
+  - remote sensing
