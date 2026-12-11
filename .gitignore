@@ -1,0 +1,31 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editors / IDEs
+.vscode/
+.idea/
+*.swp
+
+# Python / Jupyter (if you add a geemap notebook later)
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+
+# Earth Engine credentials / secrets
+credentials
+*.json.key
+*service-account*.json
+.config/earthengine/
+
+# Large outputs (share via Zenodo / Releases instead)
+outputs/
+exports/
+*.tif
+*.tiff
+*.zip
+*.shp
+*.gpkg
